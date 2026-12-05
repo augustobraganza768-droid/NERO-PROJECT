@@ -36,3 +36,5 @@ if(!motion.matches && matchMedia('(pointer:fine) and (hover:hover)').matches){
  document.querySelectorAll('.btn,.tile').forEach(el=>{el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.setProperty('--mx',`${x*12}px`);el.style.setProperty('--my',`${y*9}px`);el.style.setProperty('--rx',`${-y*7}deg`);el.style.setProperty('--ry',`${x*7}deg`);el.style.setProperty('--lx',`${(x+.5)*100}%`);el.style.setProperty('--ly',`${(y+.5)*100}%`)});el.addEventListener('pointerleave',()=>['--mx','--my','--rx','--ry'].forEach(p=>el.style.removeProperty(p)))});
  document.addEventListener('pointermove',e=>document.querySelector('.cursor-ring')?.classList.toggle('over-image',!!e.target.closest('main img,.image-expand,.nero-gallery-open')));
 })();
+// 6.0: keyboard dismissal and synchronized language control.
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.focus()}});

@@ -32,3 +32,12 @@ Fondo geométrico reconstruido a partir de la referencia, animado con CSS. Porta
 
 ## 4.4 — Dark Liquid Chrome
 Portadas de proyectos sustituidas por las imágenes aportadas, con proporciones originales y remuestreo moderado. Fondo nuevo de 1672 × 941 px, animación CSS de 8 s por tramo, degradado de portada conservado. No es simulación física ni superresolución de los logotipos.
+
+## 5.0
+Se retira la sección de proyectos destacados conceptuales y su enlace de navegación. Se mantienen los proyectos realizados y sus enlaces externos. Se amplía la sección Herramientas en español e inglés.
+
+## 6.0 Professional Edition
+Portfolio laboral bilingüe, perfil y foto, disponibilidad remota, fichas desplegables de proyectos, tecnologías agrupadas, formación declarada, cuatro CV PDF y contacto profesional. Se mantienen servicios y páginas originales. Las credenciales y enlaces individuales a repositorios no fueron aportados: no se inventan. NeroLand se presenta como adaptación de Three Acres; comprobar licencia y atribución en su repositorio antes de distribuir ese juego. Los PDF contienen datos de contacto personales y serán públicos al desplegar. Abrir con Live Server; Vercel preset Other, sin build. 
+
+### 6.1 — Certificados
+Cinco certificados originales en `img/certificados/`, accesibles mediante enlaces bilingües que abren la imagen en otra pestaña. Microsoft Learn e Inglés A2 quedan pendientes de imagen.
