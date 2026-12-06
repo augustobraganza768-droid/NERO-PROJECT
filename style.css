@@ -160,3 +160,31 @@ body::after{inset:0;background:linear-gradient(115deg,#0009,#0006 48%,#000a),rad
 .profile-panel{grid-template-columns:minmax(0,144px) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
 .profile-panel > img{display:block;width:144px;height:144px;max-width:100%;aspect-ratio:1/1;box-sizing:border-box;border:3px solid transparent;border-radius:50%;background:linear-gradient(#151715,#151715) padding-box,conic-gradient(from 35deg,#e6e8e3,#777e73,#353b35,#c6cdc0,#f0f1ed,#686f65,#e6e8e3) border-box;object-fit:cover;object-position:50% 42%;filter:saturate(.85);box-shadow:0 0 0 1px #41483e,0 8px 24px #0007,0 0 14px #a5b39a18;justify-self:center}
 @media(max-width:600px){.profile-panel{grid-template-columns:1fr;gap:22px}.profile-panel > img{width:112px;height:112px;max-width:100%;justify-self:center}}
+
+/* Nero 7.0 — Black Water: procedural monochrome caustics */
+body::before{inset:0;background:#080808 url('img/black-water-fallback.webp') center/cover no-repeat;animation:none;transform:none;filter:none;opacity:1;will-change:auto}
+body::after{inset:0;background:radial-gradient(ellipse at center,transparent 15%,#0005 100%);animation:none;transform:none}
+.nero-black-water{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;display:block}
+body.water-active::before{display:none}
+body{isolation:isolate;background:#030303}
+
+/* 7.1 — Iridescent Moss: polished moss-green chrome */
+.btn, .btn.outline, #lang, #menu, .nero-gallery-controls button {
+  color:#fff;
+  border:1px solid #a3af91;
+  background-image:linear-gradient(112deg,transparent 23%,#dce7cf12 37%,#e9f1df58 47%,#a7b89c22 53%,transparent 68%),linear-gradient(165deg,#87987a 0%,#b0bea0 9%,#657655 19%,#39482f 38%,#283522 49%,#7e916c 51%,#536748 65%,#35452d 85%,#65785a 100%);
+  background-size:240% 100%,100% 100%;
+  background-position:100% 0,0 0;
+  box-shadow:inset 0 1px 1px #f1f5e2a0,inset 0 -2px 3px #10180ecc,0 3px 10px #0007;
+  text-shadow:0 1px 3px #10180e,0 0 4px #10180e;
+  transition:background-position .85s ease,border-color .25s,box-shadow .25s,translate .2s ease;
+}
+.btn:hover, .btn.outline:hover, #lang:hover, #menu:hover, .nero-gallery-controls button:hover {
+  color:#fff;
+  border-color:#d0dbc1;
+  background-image:linear-gradient(112deg,transparent 23%,#dce7cf12 37%,#e9f1df58 47%,#a7b89c22 53%,transparent 68%),linear-gradient(165deg,#87987a 0%,#b0bea0 9%,#657655 19%,#39482f 38%,#283522 49%,#7e916c 51%,#536748 65%,#35452d 85%,#65785a 100%);
+  background-size:240% 100%,100% 100%;
+  background-position:0 0,0 0;
+  box-shadow:inset 0 1px 2px #f1f5e2b0,inset 0 -2px 3px #10180ecc,0 5px 18px #9caf7940;
+}
+@media(prefers-reduced-motion:reduce){.btn,.btn.outline,#lang,#menu,.nero-gallery-controls button{transition:none!important}}

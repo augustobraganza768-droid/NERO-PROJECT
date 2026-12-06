@@ -41,3 +41,10 @@ Portfolio laboral bilingüe, perfil y foto, disponibilidad remota, fichas desple
 
 ### 6.1 — Certificados
 Cinco certificados originales en `img/certificados/`, accesibles mediante enlaces bilingües que abren la imagen en otra pestaña. Microsoft Learn e Inglés A2 quedan pendientes de imagen.
+
+## 7.0 Black Water
+Procedural monochrome WebGL caustics, static fallback and reduced-motion support. Updated ES/EN résumé PDFs.
+
+## 7.1 — Iridescent Moss
+- Moss-green chrome buttons with a moving reflection on hover.
+- Microsoft Learn and freeCodeCamp English A2 credential links added.
